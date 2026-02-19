@@ -40,7 +40,7 @@ with st.sidebar:
         voucher = st.text_input("Codice Voucher", type="password")
         if voucher:
             # Simple voucher check (hardcoded for demo)
-            if voucher == st.secrets.get("demo_voucher", "DEMO2026"):
+            if voucher == st.secrets.get("ASWA_TOKEN", "aswa-prod"):
                 st.success("✓ Accesso autorizzato")
                 st.session_state.authenticated = True
             else:
